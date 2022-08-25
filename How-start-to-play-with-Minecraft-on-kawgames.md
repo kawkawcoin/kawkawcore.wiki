@@ -6,11 +6,8 @@ Minecraft Version 1.19.2
 
 downloas sklauncher
 
-https://skmedix.pl/sklauncher/downloads
+https://www.minecraft.net/en-us/get-minecraft
 
-download this
-
-https://bell-sw.com/pages/downloads/#/java-8-lts
 
 and this
 
