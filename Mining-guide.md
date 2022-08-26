@@ -1,0 +1,11 @@
+How to mine KAWKAW coin 
+ 
+1. Go to https://kawkawcoin.org/wallets and download the wallet for your operating system. In this example, we will use the Windows wallet. 
+2. Once the wallet is installed, securely store the 12 word seed phrase. Write it on a piece of paper! Do not take a photo, or store it on a computer! Do not tell anyone it, even those pretending to be one of us in the admin team! 
+3. Click on File- Receiving addresses 
+4. Click new, call your address something memorable, press Enter, and then click copy. You will need this address in the mining software! 
+5. There are many types of mining software. Mining software is GPU and algorithm specific. For example, I use SimpleminingOS, which is on https://simplemining.net/ There are alternatives, such as HiveOS, or Windows. Because I am using many AMD RX6600 cards, I use the latest version of Teamredminer on the official KAWKAWCOIN server. There are solo options, but here I will focus on the pool, because most people will be using one GPU. The algorithm is KAWPOW. It is a derivative of Bitcoin’s SHA-256 algorithm, but is ASIC resistant, so very good for home miners. If you go to https://hashrate.no/ then you can see the details for overclocking your GPU, to maximise efficiency and hash rate. Use the same settings as Ravencoin, as it is a good starting point. Remember, more hashrate equals more coins! 
+6. The command line for using TeamRedMiner on SMOS looks something like this  
+-a kawpow -o stratum+tcp://pool.kawkawcoin.org:10003 -u KNwjdqPXhRw1nWi9RAFK7BQYpDsT9CsSPs.4evermining -p x --api_listen --watchdog_script 
+ 
+The first part is the algorithm in use. The next is the pool address, with the pool specific port. Next comes your wallet address. This is where the receive address that you copied earlier goes. Make sure that you swap it, or you will be giving me your coins! The last part is your unique name. You can leave this blank, but it makes it easier to identify a particular rig on a server. The rest of the command line tells the rig to automatically  restart if it encounters an error.
