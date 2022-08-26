@@ -1,3 +1,7 @@
 Welcome to the kawkawcore wiki!
 
 [mining guide](https://github.com/kawkawcoin/kawkawcore/wiki/Mining-guide)
+
+[How to deploy a node on ubuntu](https://github.com/kawkawcoin/kawkawcore/wiki/How-to-deploy-a-kawkaw-node-on-ubuntu)
+
+[How to play to Minecraft](https://github.com/kawkawcoin/kawkawcore/wiki/How-start-to-play-with-Minecraft-on-kawgames)
