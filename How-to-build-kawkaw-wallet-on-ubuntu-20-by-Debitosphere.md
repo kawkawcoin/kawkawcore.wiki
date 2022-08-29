@@ -25,7 +25,7 @@ echo "rpcpassword=passs1" >> ~/.kawkaw/kawkaw.conf
 
 echo "prune=550" >> ~/.kawkaw/kawkaw.conf
 
-echo "daemon=2" >> ~/.kawkaw/kawkaw.conf
+echo "daemon=1" >> ~/.kawkaw/kawkaw.conf
 
 chmod +x kawkawd 
 
