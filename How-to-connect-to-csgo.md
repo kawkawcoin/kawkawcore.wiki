@@ -1,0 +1,1 @@
+![csgo info](https://kawgames.kawkawcoin.org/img/csgo-info.png)
