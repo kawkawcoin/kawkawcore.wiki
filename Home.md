@@ -1,5 +1,7 @@
 Welcome to the kawkawcore wiki!
 
+[backup wallet](https://github.com/kawkawcoin/kawkawcore/wiki/Backup-of-seeds-password-wallet.dat-file)
+
 [mining guide](https://github.com/kawkawcoin/kawkawcore/wiki/Mining-guide)
 
 [How to deploy a node on ubuntu](https://github.com/kawkawcoin/kawkawcore/wiki/How-to-deploy-a-kawkaw-node-on-ubuntu)
