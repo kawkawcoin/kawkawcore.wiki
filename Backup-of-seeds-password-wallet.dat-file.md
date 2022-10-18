@@ -14,3 +14,13 @@ Same for wallet.dat, if you change pc and you forgot to do a backup copy, youu c
 
 
 BACKUP ever and ever.
+
+-----------------------------------
+
+A way to recover funds may be the following:
+
+if you have seeds saved and remember old address where you stored coins, go to console and digit
+
+importaddress "putyourwalletaddressinhere"
+
+then rescan the blockchain
